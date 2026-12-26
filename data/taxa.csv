@@ -1,0 +1,501 @@
+order,taxon_id,abbreviation,scientific_name,name_fi,name_sv,name_en,legacy_abbreviation,legacy_scientific_name,taxon_rank,sensitive
+1,MX.26277,CYGOLO,Cygnus olor,kyhmyjoutsen,knölsvan,Mute Swan,,,species,0
+2,MX.26282,CYGCOL,Cygnus columbianus,pikkujoutsen,mindre sångsvan,Tundra Swan,,,species,0
+3,MX.26280,CYGCYG,Cygnus cygnus,laulujoutsen,sångsvan,Whooper Swan,,,species,0
+4,MX.26287,ANSFAB,Anser fabalis,metsähanhi,sädgås,Bean Goose,,Anser fabalis sensu lato,species,0
+5,MX.292022,ANSLIS,Anser fabalis fabalis,taigametsähanhi,tajgasädgås,Taiga Bean Goose,ANSFABF,Anser fabalis,subspecies,0
+6,MX.292023,ANSSER,Anser fabalis serrirostris,tundrametsähanhi,tundrasädgås,Tundra Bean Goose,ANSFABR,Anser serrirostris,subspecies,0
+7,MX.26288,ANSBRA,Anser brachyrhynchus,lyhytnokkahanhi,spetsbergsgås,Pink-footed Goose,,,species,0
+8,MX.26289,ANSALB,Anser albifrons,tundrahanhi,bläsgås,Greater White-fronted Goose,,,species,0
+9,MX.26290,ANSERY,Anser erythropus,kiljuhanhi,fjällgås,Lesser White-fronted Goose,,,species,1
+10,MX.26291,ANSANS,Anser anser,merihanhi,grågås,Greylag Goose,,,species,0
+11,MX.26292,ANSIND,Anser indicus,tiibetinhanhi,stripgås,Bar-headed Goose,,,species,0
+12,MX.26293,ANSCAE,Anser caerulescens,lumihanhi,snögås,Snow Goose,,,species,0
+13,MX.26294,ANSROS,Anser rossii,eskimohanhi,dvärgsnögås,Ross's Goose,,Anser rossi,species,0
+14,MX.26298,BRACAN,Branta canadensis,kanadanhanhi,kanadagås,Canada Goose,,,species,0
+15,MX.232253,BRAHUT,Branta hutchinsii,pikkukanadanhanhi,dvärgkanadagås,Cackling Goose,,,species,0
+16,MX.26299,BRALEU,Branta leucopsis,valkoposkihanhi,vitkindad gås,Barnacle Goose,,,species,0
+17,MX.26300,BRABER,Branta bernicla,sepelhanhi,prutgås,Brant,,,species,0
+18,MX.26301,BRARUF,Branta ruficollis,punakaulahanhi,rödhalsad gås,Red-breasted Goose,,,species,0
+19,MX.26319,TADFER,Tadorna ferruginea,ruostesorsa,rostand,Ruddy Shelduck,,,species,0
+20,MX.26323,TADTAD,Tadorna tadorna,ristisorsa,gravand,Common Shelduck,,,species,0
+21,MX.26348,AIXGAL,Aix galericulata,mandariinisorsa,mandarinand,Mandarin Duck,,,species,0
+22,MX.26388,SPAQUE,Spatula querquedula,heinätavi,årta,Garganey,ANAQUE,Anas querquedula,species,0
+23,MX.26389,SPADIS,Spatula discors,sinisiipitavi,blåvingad årta,Blue-winged Teal,ANADIS,Anas discors,species,0
+24,MX.26394,SPACLY,Spatula clypeata,lapasorsa,skedand,Northern Shoveler,ANACLY,Anas clypeata,species,0
+25,MX.26365,SIBFOR,Sibirionetta formosa,siperiantavi,gulkindad kricka,Baikal Teal,ANAFOR,Anas formosa,species,0
+26,MX.26364,MARSTR,Mareca strepera,harmaasorsa,snatterand,Gadwall,ANASTR,Anas strepera,species,0
+27,MX.26360,MARPEN,Mareca penelope,haapana,bläsand,Eurasian Wigeon,ANAPEN,Anas penelope,species,0
+28,MX.26361,MARAME,Mareca americana,amerikanhaapana,amerikansk bläsand,American Wigeon,ANAAME,Anas americana,species,0
+29,MX.26373,ANAPLA,Anas platyrhynchos,sinisorsa,gräsand,Mallard,,Anas platyrynchos,species,0
+30,MX.26374,ANARUB,Anas rubripes,nokisorsa,svartand,American Black Duck,,,species,0
+31,MX.26382,ANAACU,Anas acuta,jouhisorsa,stjärtand,Northern Pintail,,,species,0
+32,MX.26366,ANACRE,Anas crecca,tavi,kricka,Eurasian Teal,,Anas crecca,species,0
+33,MX.73540,ANACRECAR,Anas carolinensis,amerikantavi,amerikansk kricka,Green-winged Teal,ANACAR,Anas crecca,species,0
+34,MX.26402,NETRUF,Netta rufina,punapäänarsku,rödhuvad dykand,Red-crested Pochard,,,species,0
+35,MX.26407,AYTFER,Aythya ferina,punasotka,brunand,Common Pochard,,,species,0
+36,MX.26409,AYTCOL,Aythya collaris,amerikantukkasotka,ringand,Ring-necked Duck,,,species,0
+37,MX.26412,AYTNYR,Aythya nyroca,ruskosotka,vitögd dykand,Ferruginous Duck,,,species,0
+38,MX.26415,AYTFUL,Aythya fuligula,tukkasotka,vigg,Tufted Duck,,,species,0
+39,MX.26416,AYTMAR,Aythya marila,lapasotka,bergand,Greater Scaup,,,species,0
+40,MX.26417,AYTAFF,Aythya affinis,pikkulapasotka,mindre bergand,Lesser Scaup,,,species,0
+41,MX.26419,SOMMOL,Somateria mollissima,haahka,ejder,Common Eider,,,species,0
+42,MX.26420,SOMSPE,Somateria spectabilis,kyhmyhaahka,praktejder,King Eider,,,species,0
+43,MX.26423,POLSTE,Polysticta stelleri,allihaahka,alförrädare,Steller's Eider,,,species,0
+44,MX.26425,HISHIS,Histrionicus histrionicus,virta-alli,strömand,Harlequin Duck,,,species,0
+45,MX.26427,CLAHYE,Clangula hyemalis,alli,alfågel,Long-tailed Duck,,,species,0
+46,MX.26429,MELNIG,Melanitta nigra,mustalintu,sjöorre,Common Scoter,,Oidemia nigra,species,0
+47,MX.73587,MELAME,Melanitta americana,amerikanmustalintu,amerikansk sjöorre,Black Scoter,,,species,0
+48,MX.26430,MELPER,Melanitta perspicillata,pilkkaniska,vitnackad svärta,Surf Scoter,,,species,0
+49,MX.26431,MELFUS,Melanitta fusca,pilkkasiipi,svärta,Velvet Scoter,,,species,0
+50,MX.5080627,,Melanitta deglandi,amerikanpilkkasiipi,amerikansk knölsvärta,White-winged Scoter,MELDEGD,Melanitta deglandi,species,0
+51,MX.5080628,MELSTE,Melanitta stejnegeri,siperianpilkkasiipi,sibirisk knölsvärta,Stejneger's Scoter,MELDEGS,Melanitta deglandi,species,0
+52,MX.26435,BUCCLA,Bucephala clangula,telkkä,knipa,Common Goldeneye,,,species,0
+53,MX.26438,MERALB,Mergellus albellus,uivelo,salskrake,Smew,,Mergus albellus,species,0
+54,MX.26440,MERSER,Mergus serrator,tukkakoskelo,småskrake,Red-breasted Merganser,,,species,0
+55,MX.26442,MERMER,Mergus merganser,isokoskelo,storskrake,Common Merganser,,,species,0
+56,MX.26447,OXYJAM,Oxyura jamaicensis,kuparisorsa,amerikansk kopparand,Ruddy Duck,,,species,0
+57,MX.27058,COTCOT,Coturnix coturnix,viiriäinen,vaktel,Common Quail,,,species,0
+58,MX.26931,TETBON,Tetrastes bonasia,pyy,järpe,Hazel Grouse,BONBON,Bonasa bonasia; Bonasia bonasia,species,0
+59,MX.26921,LAGLAG,Lagopus lagopus,riekko,dalripa,Willow Ptarmigan,,,species,0
+60,MX.26922,LAGMUT,Lagopus muta,kiiruna,fjällripa,Rock Ptarmigan,,Lagopus mutus,species,0
+61,MX.26926,LYRTET,Lyrurus tetrix,teeri,orre,Black Grouse,TETRIX,Tetrao tetrix,species,0
+62,MX.26928,TETURO,Tetrao urogallus,metso,tjäder,Western Capercaillie,,,species,0
+63,MX.27048,PERPER,Perdix perdix,peltopyy,rapphöna,Grey Partridge,,,species,0
+64,MX.27152,PHACOL,Phasianus colchicus,fasaani,fasan,Common Pheasant,,,species,0
+65,MX.25836,GAVSTE,Gavia stellata,kaakkuri,smålom,Red-throated Loon,,Colymbus stellatus,species,0
+66,MX.25837,GAVARC,Gavia arctica,kuikka,storlom,Black-throated Loon,,Colymbus arcticus,species,0
+67,MX.25838,GAVPAC,Gavia pacifica,tundrakuikka,stillahavslom,Pacific Loon,,,species,0
+68,MX.25839,GAVIMM,Gavia immer,amerikanjääkuikka,svartnäbbad islom,Common Loon,,Colymbus immer,species,0
+69,MX.25840,GAVADA,Gavia adamsii,jääkuikka,vitnäbbad islom,Yellow-billed Loon,,Colymbus adamsii,species,0
+70,MX.25844,TACRUF,Tachybaptus ruficollis,pikku-uikku,smådopping,Little Grebe,,Podiceps ruficollis; Poliocephalus ruficollis,species,0
+71,MX.25860,PODCRI,Podiceps cristatus,silkkiuikku,skäggdopping,Great Crested Grebe,,,species,0
+72,MX.25859,PODGRI,Podiceps grisegena,härkälintu,gråhakedopping,Red-necked Grebe,,Podiceps griseigena,species,0
+73,MX.25861,PODAUR,Podiceps auritus,mustakurkku-uikku,svarthakedopping,Horned Grebe,,,species,0
+74,MX.25862,PODNIG,Podiceps nigricollis,mustakaulauikku,svarthalsad dopping,Black-necked Grebe,,,species,0
+75,MX.25892,FULGLA,Fulmarus glacialis,myrskylintu,stormfågel,Northern Fulmar,,,species,0
+76,MX.25963,ARDGRI,Ardenna grisea,nokiliitäjä,grålira,Sooty Shearwater,PUFGRI,Puffinus griseus,species,0
+77,MX.25960,ARDVIS,Ardenna gravis,isoliitäjä,större lira,Great Shearwater,PUFGRA,Puffinus gravis,species,0
+78,MX.25967,PUFPUF,Puffinus puffinus,pikkuliitäjä,mindre lira,Manx Shearwater,,,species,0
+79,MX.25988,HYDPEL,Hydrobates pelagicus,merikeiju,stormsvala,European Storm Petrel,,,species,0
+80,MX.25994,HYDLEU,Hydrobates leucorhous,myrskykeiju,klykstjärtad stormsvala,Leach's Storm Petrel,OCELEU,Oceanodroma leucorhoa; Oceanodroma leucorrhoa,species,0
+81,MX.26027,MORBAS,Morus bassanus,suula,havssula,Northern Gannet,SULBAS,Sula bassana,species,0
+82,MX.26071,,Microcarbo pygmaeus,pikkumerimetso,dvärgskarv,Pygmy Cormorant,PHAPYG,Phalacrocorax pygmaeus; Phalacrocorax pygmeus,species,0
+83,MX.26043,PHACAR,Phalacrocorax carbo,merimetso,storskarv,Great Cormorant,PHACARSIN,,species,0
+84,MX.26051,GULARI,Gulosus aristotelis,karimetso,toppskarv,European Shag,PHAARI,Phalacrocorax aristotelis,species,0
+85,MX.26017,PELONO,Pelecanus onocrotalus,pelikaani,vit pelikan,Great White Pelican,,,species,0
+86,MX.26021,,Pelecanus crispus,kiharapelikaani,,Dalmatian Pelican,,,species,0
+87,MX.26164,BOTSTE,Botaurus stellaris,kaulushaikara,rördrom,Eurasian Bittern,,,species,0
+88,MX.26155,BOTMIN,Botaurus minutus,pikkuhaikara,dvärgrördrom,Little Bittern,IXOMIN,Ixobrychus minutus,species,0
+89,MX.26133,NYCNYC,Nycticorax nycticorax,yöhaikara,natthäger,Black-crowned Night Heron,,,species,0
+90,MX.26121,ARDRAL,Ardeola ralloides,rääkkähaikara,rallhäger,Squacco Heron,,Ardea ralloides,species,0
+91,MX.26115,EGRGAR,Egretta garzetta,silkkihaikara,silkeshäger,Little Egret,,,species,0
+92,MX.26105,ARDALB,Ardea alba,jalohaikara,ägretthäger,Great Egret,EGRALB,Egretta alba; Casmerodius albus,species,0
+93,MX.26119,ARDIBI,Ardea ibis,lehmähaikara,kohäger,Western Cattle Egret,BUBIBI,Bubulcus ibis,species,0
+94,MX.26103,ARDPUR,Ardea purpurea,ruskohaikara,purpurhäger,Purple Heron,,,species,0
+95,MX.26094,ARDCIN,Ardea cinerea,harmaahaikara,gråhäger,Grey Heron,,,species,0
+96,MX.26182,CICNIG,Ciconia nigra,mustahaikara,svart stork,Black Stork,,,species,0
+97,MX.26187,CICCIC,Ciconia ciconia,kattohaikara,vit stork,White Stork,,,species,0
+98,MX.26234,PLEFAL,Plegadis falcinellus,pronssi-iibis,bronsibis,Glossy Ibis,,,species,0
+99,MX.26240,PLALEU,Platalea leucorodia,kapustahaikara,skedstork,Eurasian Spoonbill,,,species,0
+100,MX.26488,PERAPI,Pernis apivorus,mehiläishaukka,bivråk,European Honey Buzzard,,,species,0
+101,MX.26489,,Pernis ptilorhynchus,idänmehiläishaukka,tofsbivråk,Oriental Honey Buzzard,,,species,0
+102,MX.26518,MILMIG,Milvus migrans,haarahaukka,brun glada,Black Kite,,,species,0
+103,MX.26519,MILMIL,Milvus milvus,isohaarahaukka,röd glada,Red Kite,,,species,0
+104,MX.26528,HALLEU,Haliaeetus leucoryphus,aromerikotka,bandhavsörn,Pallas's Fish Eagle,,,species,0
+105,MX.26530,HALALB,Haliaeetus albicilla,merikotka,havsörn,White-tailed Sea Eagle,,Haliaetus albicilla,species,1
+106,MX.26551,NEOPER,Neophron percnopterus,pikkukorppikotka,smutsgam,Egyptian Vulture,,,species,0
+107,MX.26543,GYPFUL,Gyps fulvus,hanhikorppikotka,gåsgam,Griffon Vulture,,,species,0
+108,MX.26536,AEGMON,Aegypius monachus,munkkikorppikotka,grågam,Cinereous Vulture,,,species,0
+109,MX.26557,CIRGAL,Circaetus gallicus,käärmekotka,ormörn,Short-toed Snake Eagle,,,species,0
+110,MX.26597,CIRAER,Circus aeruginosus,ruskosuohaukka,brun kärrhök,Western Marsh Harrier,,Circus aeroginosus,species,0
+111,MX.26592,CIRCYA,Circus cyaneus,sinisuohaukka,blå kärrhök,Hen Harrier,,,species,0
+112,MX.26594,CIRMAC,Circus macrourus,arosuohaukka,stäpphök,Pallid Harrier,,,species,0
+113,MX.26596,CIRPYG,Circus pygargus,niittysuohaukka,ängshök,Montagu's Harrier,,,species,1
+114,MX.26639,ACCNIS,Accipiter nisus,varpushaukka,sparvhök,Eurasian Sparrowhawk,,,species,0
+115,MX.26701,BUTBUT,Buteo buteo,hiirihaukka,ormvråk,Common Buzzard,,,species,0
+116,MX.26705,BUTRUF,Buteo rufinus,arohiirihaukka,örnvråk,Long-legged Buzzard,,,species,0
+117,MX.26704,BUTLAG,Buteo lagopus,piekana,fjällvråk,Rough-legged Buzzard,,,species,0
+118,MX.26722,CLAPOM,Clanga pomarina,pikkukiljukotka,mindre skrikörn,Lesser Spotted Eagle,AQUPOM,Aquila pomarina,species,0
+119,MX.26723,CLACLA,Clanga clanga,kiljukotka,större skrikörn,Greater Spotted Eagle,AQUCLA,Aquila clanga,species,1
+120,MX.26734,HIEPEN,Hieraaetus pennatus,pikkukotka,dvärgörn,Booted Eagle,AQUPEN,Aquila pennata,species,0
+121,MX.73542,AQUNIP,Aquila nipalensis,arokotka,stäppörn,Steppe Eagle,,,species,0
+122,MX.26725,AQUHEL,Aquila heliaca,keisarikotka,kejsarörn,Eastern Imperial Eagle,,,species,0
+123,MX.26727,AQUCHR,Aquila chrysaetos,maakotka,kungsörn,Golden Eagle,,,species,1
+124,MX.26647,ASTGEN,Astur gentilis,kanahaukka,duvhök,Northern Goshawk,ACCGEN,Accipiter gentilis,species,0
+125,MX.26472,PANHAL,Pandion haliaetus,sääksi,fiskgjuse,Osprey,,,species,0
+126,MX.26792,FALNAU,Falco naumanni,pikkutuulihaukka,rödfalk,Lesser Kestrel,,,species,0
+127,MX.26796,FALTIN,Falco tinnunculus,tuulihaukka,tornfalk,Common Kestrel,,,species,0
+128,MX.26805,FALVES,Falco vespertinus,punajalkahaukka,aftonfalk,Red-footed Falcon,,,species,0
+129,MX.26808,FALCOL,Falco columbarius,ampuhaukka,stenfalk,Merlin,,Falco colombarius,species,0
+130,MX.26811,FALSUB,Falco subbuteo,nuolihaukka,lärkfalk,Eurasian Hobby,,,species,0
+131,MX.26815,FALELE,Falco eleonorae,välimerenhaukka,eleonorafalk,Eleonora's Falcon,,,species,0
+132,MX.26824,FALCHE,Falco cherrug,aavikkohaukka,tatarfalk,Saker Falcon,,,species,0
+133,MX.26825,FALRUS,Falco rusticolus,tunturihaukka,jaktfalk,Gyrfalcon,,,species,1
+134,MX.26828,FALPER,Falco peregrinus,muuttohaukka,pilgrimsfalk,Peregrine Falcon,,,species,1
+135,MX.27276,RALAQU,Rallus aquaticus,luhtakana,vattenrall,Water Rail,,,species,0
+136,MX.27345,PORPOR,Porzana porzana,luhtahuitti,småfläckig sumphöna,Spotted Crake,,,species,0
+137,MX.27342,ZAPPAR,Zapornia parva,pikkuhuitti,mindre sumphöna,Little Crake,PORPAR,Porzana parva,species,0
+138,MX.27343,ZAPPUS,Zapornia pusilla,kääpiöhuitti,dvärgsumphöna,Baillon's Crake,PORPUS,Porzana pusilla,species,0
+139,MX.27328,CRECRE,Crex crex,ruisrääkkä,kornknarr,Corn Crake,,,species,0
+140,MX.27364,GALCHL,Gallinula chloropus,liejukana,rörhöna,Common Moorhen,,,species,0
+141,MX.27381,FULATR,Fulica atra,nokikana,sothöna,Eurasian Coot,,,species,0
+142,MX.27217,ANTCAN,Antigone canadensis,hietakurki,prärietrana,Sandhill Crane,GRUCAN,Grus canadensis,species,0
+143,MX.27227,GRUVIR,Grus virgo,neitokurki,jungfrutrana,Demoiselle Crane,,Anthropoides virgo,species,0
+144,MX.27214,GRUGRU,Grus grus,kurki,trana,Common Crane,,,species,0
+145,MX.27403,TETTET,Tetrax tetrax,pikkutrappi,småtrapp,Little Bustard,TETRAX,Otis tetrax,species,0
+146,MX.73562,CHLMAC,Chlamydotis macqueenii,idänkaulustrappi,kragtrapp,Macqueen's Bustard,,Chlamydotis undulata,species,0
+147,MX.27418,OTITAR,Otis tarda,isotrappi,stortrapp,Great Bustard,,,species,0
+148,MX.27492,BUROED,Burhinus oedicnemus,paksujalka,tjockfot,Eurasian Stone-curlew,,,species,0
+149,MX.27475,HIMHIM,Himantopus himantopus,pitkäjalka,styltlöpare,Black-winged Stilt,,,species,0
+150,MX.27486,RECAVO,Recurvirostra avosetta,avosetti,skärfläcka,Pied Avocet,,Recurvirostra avocetta,species,0
+151,MX.27459,HAEOST,Haematopus ostralegus,meriharakka,strandskata,Eurasian Oystercatcher,,,species,0
+152,MX.27555,PLUFUL,Pluvialis fulva,siperiankurmitsa,sibirisk tundrapipare,Pacific Golden Plover,,,species,0
+153,MX.27554,PLUDOM,Pluvialis dominica,amerikankurmitsa,amerikansk tundrapipare,American Golden Plover,,,species,0
+154,MX.27553,PLUAPR,Pluvialis apricaria,kapustarinta,ljungpipare,European Golden Plover,,Charadrius apricarius; Anarhynchus atrifrons,species,0
+155,MX.27556,PLUSQU,Pluvialis squatarola,tundrakurmitsa,kustpipare,Grey Plover,,Squatarola squatarola; Charadrius squatarola,species,0
+156,MX.27540,VANGRE,Vanellus gregarius,arohyyppä,stäppvipa,Sociable Lapwing,,,species,0
+157,MX.27541,VANLEU,Vanellus leucurus,suohyyppä,sumpvipa,White-tailed Lapwing,,,species,0
+158,MX.27527,VANVAN,Vanellus vanellus,töyhtöhyyppä,tofsvipa,Northern Lapwing,,,species,0
+159,MX.27582,ANAASI,Anarhynchus asiaticus,kaspiantylli,kaspisk pipare,Caspian Plover,CHAASI,Charadrius asiaticus,species,0
+160,MX.27583,ANAVER,Anarhynchus veredus,gobintylli,orientpipare,Oriental Plover,CHAVER,Charadrius veredus,species,0
+161,MX.5126825,ANAATR,Anarhynchus atrifons,ylänkötylli,tibetpipare,Tibetan Sand Plover,,,species,0
+162,MX.27581,ANALES,Anarhynchus leschenaultii,aavikkotylli,ökenpipare,Greater Sand Plover,CHALES,Charadrius leschenaultii,species,0
+163,MX.27570,ANAALE,Anarhynchus alexandrinus,mustajalkatylli,svartbent strandpipare,Kentish Plover,CHAALE,Charadrius alexandrinus,species,0
+164,MX.27559,CHAHIA,Charadrius hiaticula,tylli,större strandpipare,Common Ringed Plover,,,species,0
+165,MX.27597,EUDMOR,Eudromias morinellus,keräkurmitsa,fjällpipare,Eurasian Dotterel,CHAMOR,Charadrius morinellus,species,0
+166,MX.27562,THIDUB,Thinornis dubius,pikkutylli,mindre strandpipare,Little Ringed Plover,CHADUB,Charadrius dubius,species,0
+167,MX.27617,BARLON,Bartramia longicauda,preeriakahlaaja,piparsnäppa,Upland Sandpiper,,,species,0
+168,MX.27608,NUMMIN,Numenius minutus,taigakuovi,dvärgspov,Little Curlew,,,species,0
+169,MX.27610,NUMPHA,Numenius phaeopus,pikkukuovi,småspov,Whimbrel,,,species,0
+170,MX.27613,NUMARQ,Numenius arquata,kuovi,storspov,Eurasian Curlew,NUMARQARQ,Numenius arcuata,species,0
+171,MX.27603,LIMLIM,Limosa limosa,mustapyrstökuiri,rödspov,Black-tailed Godwit,LIMLIMLIM,,species,0
+172,MX.27605,LIMLAP,Limosa lapponica,punakuiri,myrspov,Bar-tailed Godwit,,,species,0
+173,MX.27642,AREINT,Arenaria interpres,karikukko,roskarl,Ruddy Turnstone,,,species,0
+174,MX.27682,CALCAN,Calidris canutus,isosirri,kustsnäppa,Red Knot,,Calidris canuta,species,0
+175,MX.27710,CALPUG,Calidris pugnax,suokukko,brushane,Ruff,PHIPUG,Philomachus pugnax; Tringa pugnax,species,0
+176,MX.27695,CALACU,Calidris acuminata,suippopyrstösirri,spetsstjärtad snäppa,Sharp-tailed Sandpiper,,,species,0
+177,MX.27704,CALFAL,Calidris falcinellus,jänkäsirriäinen,myrsnäppa,Broad-billed Sandpiper,LIMFAL,Limicola falcinellus,species,0
+178,MX.27700,CALFER,Calidris ferruginea,kuovisirri,spovsnäppa,Curlew Sandpiper,,,species,0
+179,MX.27706,CALHIM,Calidris himantopus,pitkäkoipisirri,Styltsnäppa,Stilt Sandpiper,,Micropalama himantopus,species,0
+180,MX.27687,CALRUF,Calidris ruficollis,rusokaulasirri,rödhalsad snäppa,Red-necked Stint,CALLIS,,species,0
+181,MX.27690,CALSMI,Calidris subminuta,siperiansirri,långtåsnäppa,Long-toed Stint,CALSUB,,species,0
+182,MX.27689,CALTEM,Calidris temminckii,lapinsirri,mosnäppa,Temminck's Stint,,,species,1
+183,MX.27684,CALALB,Calidris alba,pulmussirri,sandlöpare,Sanderling,,Crocethia alba,species,0
+184,MX.27699,CALALP,Calidris alpina,suosirri,kärrsnäppa,Dunlin,,,species,1
+185,MX.27697,CALMAR,Calidris maritima,merisirri,skärsnäppa,Purple Sandpiper,,,species,0
+186,MX.27693,CALBAI,Calidris bairdii,eskimosirri,gulbröstad snäppa,Baird's Sandpiper,,,species,0
+187,MX.27688,CALMIN,Calidris minuta,pikkusirri,småsnäppa,Little Stint,CALUTA,,species,0
+188,MX.27692,CALFUS,Calidris fuscicollis,valkoperäsirri,vitgumpsnäppa,White-rumped Sandpiper,,,species,0
+189,MX.27691,CALLLA,Calidris minutilla,amerikansirri,dvärgsnäppa,Least Sandpiper,,,species,0
+190,MX.27708,CALSRU,Calidris subruficollis,tundravikla,prärielöpare,Buff-breasted Sandpiper,TRYSUB,Tryngites subruficollis,species,0
+191,MX.27694,CALMEL,Calidris melanotos,palsasirri,tuvsnäppa,Pectoral Sandpiper,,,species,0
+192,MX.27645,PHATRI,Phalaropus tricolor,amerikanvesipääsky,wilsonsimsnäppa,Wilson's Phalarope,,Steganopus tricolor,species,0
+193,MX.27646,PHALOB,Phalaropus lobatus,vesipääsky,smalnäbbad simsnäppa,Red-necked Phalarope,,Lobipes lobatus,species,0
+194,MX.27647,PHAFUL,Phalaropus fulicarius,isovesipääsky,brednäbbad simsnäppa,Red Phalarope,,,species,0
+195,MX.27632,XENCIN,Xenus cinereus,rantakurvi,tereksnäppa,Terek Sandpiper,,,species,1
+196,MX.27634,ACTHYP,Actitis hypoleucos,rantasipi,drillsnäppa,Common Sandpiper,,Tringa hypoleucos,species,0
+197,MX.27635,ACTMAC,Actitis macularius,amerikansipi,fläckdrillsnäppa,Spotted Sandpiper,,Actitis macularia,species,0
+198,MX.27626,TRIOCH,Tringa ochropus,metsäviklo,skogssnäppa,Green Sandpiper,,,species,0
+199,MX.27619,TRIERY,Tringa erythropus,mustaviklo,svartsnäppa,Spotted Redshank,,,species,0
+200,MX.27622,TRINEB,Tringa nebularia,valkoviklo,gluttsnäppa,Common Greenshank,,Totanus glottis,species,0
+201,MX.27625,TRIFLA,Tringa flavipes,keltajalkaviklo,mindre gulbena,Lesser Yellowlegs,,,species,0
+202,MX.27621,TRISTA,Tringa stagnatilis,lampiviklo,dammsnäppa,Marsh Sandpiper,,,species,0
+203,MX.27628,TRIGLA,Tringa glareola,liro,grönbena,Wood Sandpiper,,,species,0
+204,MX.27620,TRITOT,Tringa totanus,punajalkaviklo,rödbena,Common Redshank,,Totanus calidris,species,0
+205,MX.27674,LYMMIN,Lymnocryptes minimus,jänkäkurppa,Dvärgbeckasin,Jack Snipe,,Lymnocryptes minima,species,0
+206,MX.27677,LIMSCO,Limnodromus scolopaceus,tundrakurppelo,större beckasinsnäppa,Long-billed Dowitcher,,,species,0
+207,MX.27649,SCORUS,Scolopax rusticola,lehtokurppa,morkulla,Eurasian Woodcock,,,species,0
+208,MX.27666,GALGAL,Gallinago gallinago,taivaanvuohi,enkelbeckasin,Common Snipe,,Capella gallinago,species,0
+209,MX.73576,GALDEL,Gallinago delicata,amerikantaivaanvuohi,wilsonbeckasin,Wilson's Snipe,,,species,0
+210,MX.27665,GALMED,Gallinago media,heinäkurppa,dubbelbeckasin,Great Snipe,,,species,1
+211,MX.27662,GALMEG,Gallinago megala,siperiankurppa,taigabeckasin,Swinhoe's Snipe,,Capella megala,species,0
+212,MX.27518,GLAPRA,Glareola pratincola,pääskykahlaaja,rödvingad vadarsvala,Collared Pratincole,,,species,0
+213,MX.27519,GLAMAL,Glareola maldivarum,aasianpääskykahlaaja,orientvadarsvala,Oriental Pratincole,,,species,0
+214,MX.27520,GLANOR,Glareola nordmanni,aropääskykahlaaja,svartvingad vadarsvala,Black-winged Pratincole,,,species,0
+215,MX.27506,CURSOR,Cursorius cursor,aavikkojuoksija,ökenlöpare,Cream-coloured Courser,CURCUR,,species,0
+216,MX.27729,STEPOM,Stercorarius pomarinus,leveäpyrstökihu,bredstjärtad labb,Pomarine Jaeger,,,species,0
+217,MX.27730,STECUS,Stercorarius parasiticus,merikihu,kustlabb,Parasitic Jaeger,,,species,0
+218,MX.27731,STELON,Stercorarius longicaudus,tunturikihu,fjällabb,Long-tailed Jaeger,,,species,0
+219,MX.27724,STESKU,Stercorarius skua,isokihu,storlabb,Great Skua,CATSKU,Catharacta skua,species,0
+220,MX.27877,FRAARC,Fratercula arctica,lunni,lunnefågel,Atlantic Puffin,,,species,0
+221,MX.27855,CEPGRY,Cepphus grylle,riskilä,tobisgrissla,Black Guillemot,,,species,0
+222,MX.27864,SYNANT,Synthliboramphus antiquus,mustakurkkumurri,kragalka,Ancient Murrelet,,,species,0
+223,MX.27850,ALCTOR,Alca torda,ruokki,tordmule,Razorbill,,,species,0
+224,MX.27848,ALLALL,Alle alle,pikkuruokki,alkekung,Little Auk,,Plautus alle,species,0
+225,MX.27853,URIAAL,Uria aalge,etelänkiisla,sillgrissla,Common Murre,,,species,1
+226,MX.27852,URILOM,Uria lomvia,pohjankiisla,spetsbergsgrissla,Thick-billed Murre,,,species,0
+227,MX.27821,STEALB,Sternula albifrons,pikkutiira,småtärna,Little Tern,,Sterna albifrons,species,0
+228,MX.27795,GELNIL,Gelochelidon nilotica,hietatiira,sandtärna,Gull-billed Tern,STENIL,,species,0
+229,MX.27797,HYDCAS,Hydroprogne caspia,räyskä,skräntärna,Caspian Tern,STECAS,Sterna caspia; Hydroprogne tschegrava; Helopus caspius,species,0
+230,MX.27789,CHLHYB,Chlidonias hybrida,valkoposkitiira,skäggtärna,Whiskered Tern,,Chlidonias hybridus,species,0
+231,MX.27791,CHLNIG,Chlidonias niger,mustatiira,svarttärna,Black Tern,,Chlidonias nigra; Chilidonias niger,species,0
+232,MX.27790,CHLLEU,Chlidonias leucopterus,valkosiipitiira,vitvingad tärna,White-winged Tern,,Chlidonias leucoptera,species,0
+233,MX.27802,STEAEA,Sterna paradisaea,lapintiira,silvertärna,Arctic Tern,,Sterna macrura; Sterna paradisea,species,0
+234,MX.27801,STEHIR,Sterna hirundo,kalatiira,fisktärna,Common Tern,,,species,0
+235,MX.27830,THASAN,Thalasseus sandvicensis,riuttatiira,kentsk tärna,Sandwich Tern,STESAN,Sterna sandvicensis,species,0
+236,MX.27777,HYDMIN,Hydrocoloeus minutus,pikkulokki,dvärgmås,Little Gull,LARMIN,Larus minutus,species,0
+237,MX.27780,RHOROS,Rhodostethia rosea,ruusulokki,rosenmås,Ross's Gull,,,species,0
+238,MX.27737,PAGEBU,Pagophila eburnea,jäälokki,ismås,Ivory Gull,,,species,0
+239,MX.27787,XEMSAB,Xema sabini,tiiralokki,tärnmås,Sabine's Gull,,Larus sabini; Larus sabini; Larus sabini,species,0
+240,MX.27782,RISTRI,Rissa tridactyla,pikkukajava,tretåig mås,Black-legged Kittiwake,,,species,0
+241,MX.27775,CHRGEN,Chroicocephalus genei,kaitanokkalokki,långnäbbad mås,Slender-billed Gull,LARGEN,Larus genei,species,0
+242,MX.27774,CHRRID,Chroicocephalus ridibundus,naurulokki,skrattmås,Black-headed Gull,LARRID,Larus ridibundus,species,0
+243,MX.27764,LEUATR,Leucophaeus atricilla,nokisiipilokki,sotvingad mås,Laughing Gull,LARATR,Larus atricilla,species,0
+244,MX.27768,LEUPIP,Leucophaeus pipixcan,preerianaurulokki,präriemås,Franklin's Gull,LARPIP,Larus pipixcan,species,0
+245,MX.27746,ICHAUD,Ichthyaetus audouinii,välimerenlokki,rödnäbbad trut,Audouin's Gull,LARAUD,Larus audouinii,species,0
+246,MX.27770,ICHMEL,Ichthyaetus melanocephalus,mustanmerenlokki,svarthuvad mås,Mediterranean Gull,LARMEL,Larus melanocephalus,species,0
+247,MX.27748,LARCAN,Larus canus,kalalokki,fiskmås,Mew Gull,,,species,0
+248,MX.73583,LARCAC,Larus cachinnans,aroharmaalokki,kaspisk trut,Caspian Gull,,,species,0
+249,MX.27750,LARARG,Larus argentatus,harmaalokki,gråtrut,European Herring Gull,,,species,0
+250,MX.73584,LARMIC,Larus michahellis,etelänharmaalokki,medelhavstrut,Yellow-legged Gull,,Larus michaellis,species,0
+251,MX.27759,LARMAR,Larus marinus,merilokki,havstrut,Great Black-backed Gull,,,species,0
+252,MX.27761,LARHYP,Larus hyperboreus,isolokki,vittrut,Glaucous Gull,,,species,0
+253,MX.27753,LARFUS,Larus fuscus,selkälokki,silltrut,Lesser Black-backed Gull,LARFUSFUS,,species,0
+254,MX.27758,LARSCH,Larus schistisagus,ohotanlokki,skiffertrut,Slaty-backed Gull,,,species,0
+255,MX.27762,LARGLA,Larus glaucoides,grönlanninlokki,vitvingad trut,Iceland Gull,,,species,0
+256,MX.27885,SYRPAR,Syrrhaptes paradoxus,arokyyhky,stäppflyghöna,Pallas's Sandgrouse,,,species,0
+257,MX.27903,COLLIV,Columba livia,kesykyyhky,klippduva,Rock Dove,,,species,0
+258,MX.27908,COLOEN,Columba oenas,uuttukyyhky,skogsduva,Stock Dove,,,species,0
+259,MX.27911,COLPAL,Columba palumbus,sepelkyyhky,ringduva,Common Wood Pigeon,,,species,0
+260,MX.27960,STRDEC,Streptopelia decaocto,turkinkyyhky,turkduva,Eurasian Collared Dove,,,species,0
+261,MX.27955,STRTUR,Streptopelia turtur,turturikyyhky,turturduva,European Turtle Dove,,,species,0
+262,MX.27958,STRORI,Streptopelia orientalis,idänturturikyyhky,större turturduva,Oriental Turtle Dove,,,species,0
+263,MX.28699,CLAGLA,Clamator glandarius,harakkakäki,skatgök,Great Spotted Cuckoo,,,species,0
+264,MX.28715,CUCCAN,Cuculus canorus,käki,gök,Common Cuckoo,CUCCANP,,species,0
+265,MX.5006517,CUCOPT,Cuculus optatus,idänkäki,tajgagök,Oriental Cuckoo,CUCSAT,,species,0
+266,MX.28881,TYTALB,Tyto alba,tornipöllö,tornuggla,Western Barn Owl,,,species,0
+267,MX.28914,OTUSCO,Otus scops,kyläpöllönen,dvärguv,Eurasian Scops Owl,,,species,0
+268,MX.28965,BUBBUB,Bubo bubo,huuhkaja,berguv,Eurasian Eagle-owl,,,species,0
+269,MX.28987,BUBSCA,Bubo scandiacus,tunturipöllö,fjälluggla,Snowy Owl,NYCSCA,Nyctea scandiaca,species,1
+270,MX.29008,SURULU,Surnia ulula,hiiripöllö,hökuggla,Northern Hawk-Owl,,,species,0
+271,MX.29011,GLAPAS,Glaucidium passerinum,varpuspöllö,sparvuggla,Eurasian Pygmy Owl,,,species,0
+272,MX.29033,ATHNOC,Athene noctua,minervanpöllö,minervauggla,Little Owl,,,species,0
+273,MX.28998,STRALU,Strix aluco,lehtopöllö,kattuggla,Tawny Owl,STRALUP,,species,0
+274,MX.29003,STRURA,Strix uralensis,viirupöllö,slaguggla,Ural Owl,,,species,0
+275,MX.29004,STRNEB,Strix nebulosa,lapinpöllö,lappuggla,Great Grey Owl,,,species,0
+276,MX.29068,ASIOTU,Asio otus,sarvipöllö,hornuggla,Long-eared Owl,,,species,0
+277,MX.29072,ASIFLA,Asio flammeus,suopöllö,jorduggla,Short-eared Owl,,,species,0
+278,MX.29038,AEGFUN,Aegolius funereus,helmipöllö,pärluggla,Boreal Owl,,,species,0
+279,MX.29172,CAPEUR,Caprimulgus europaeus,kehrääjä,nattskärra,European Nightjar,,,species,0
+280,MX.29286,HIRCAU,Hirundapus caudacutus,piikkipyrstökiitäjä,taggstjärtseglare,White-throated Needletail,,Hirundapus caudacuta,species,0
+281,MX.29315,TACMEL,Tachymarptis melba,alppikiitäjä,alpseglare,Alpine Swift,APUMEL,Apus melba,species,0
+282,MX.29330,APUCAF,Apus caffer,häätökiitäjä,vitgumpseglare,White-rumped Swift,,,species,0
+283,MX.29324,APUAPU,Apus apus,tervapääsky,tornseglare,Common Swift,,,species,0
+284,MX.29323,APUPAL,Apus pallidus,vaaleakiitäjä,blek tornseglare,Pallid Swift,,,species,0
+285,MX.29860,ALCATT,Alcedo atthis,kuningaskalastaja,kungsfiskare,Common Kingfisher,,,species,1
+286,MX.29998,MERAPI,Merops apiaster,mehiläissyöjä,biätare,European Bee-eater,,,species,0
+287,MX.29996,MERPER,Merops persicus,vihermehiläissyöjä,grön biätare,Blue-cheeked Bee-eater,,Merops superciliosus,species,0
+288,MX.30004,CORGAR,Coracias garrulus,sininärhi,blåkråka,European Roller,,,species,0
+289,MX.30031,UPUEPO,Upupa epops,harjalintu,härfågel,Eurasian Hoopoe,,,species,0
+290,MX.30333,JYNTOR,Jynx torquilla,käenpiika,göktyta,Eurasian Wryneck,,,species,0
+291,MX.30530,PICCAN,Picus canus,harmaapäätikka,gråspett,Grey-headed Woodpecker,,,species,0
+292,MX.30527,PICVIR,Picus viridis,vihertikka,gröngöling,European Green Woodpecker,,,species,0
+293,MX.30504,DRYMAR,Dryocopus martius,palokärki,spillkråka,Black Woodpecker,,,species,0
+294,MX.30438,DENLEU,Dendrocopos leucotos,valkoselkätikka,vitryggig hackspett,White-backed Woodpecker,,Picoides leucotos,species,0
+295,MX.30443,DENMAJ,Dendrocopos major,käpytikka,större hackspett,Great Spotted Woodpecker,,Picoides major; Dryobates major; Dendrocopus major; Picus major,species,0
+296,MX.30453,PICTRI,Picoides tridactylus,pohjantikka,tretåig hackspett,Eurasian Three-toed Woodpecker,,,species,0
+297,MX.30437,DENMED,Dendrocoptes medius,tammitikka,mellanspett,Middle Spotted Woodpecker,,Picoides medius; Dendrocopos medius; Leiopicus medius,species,0
+298,MX.30428,DRYMIN,Dryobates minor,pikkutikka,mindre hackspett,Lesser Spotted Woodpecker,DENMIN,Picoides minor; Dendrocopos minor; Dendrocopus minor,species,0
+299,MX.33629,LOCLAN,Locustella lanceolata,viirusirkkalintu,träsksångare,Lanceolated Warbler,,,species,0
+300,MX.33630,LOCNAE,Locustella naevia,pensassirkkalintu,gräshoppsångare,Common Grasshopper Warbler,,,species,0
+301,MX.33634,LOCFLU,Locustella fluviatilis,viitasirkkalintu,flodsångare,River Warbler,,,species,0
+302,MX.33635,LOCLUS,Locustella luscinioides,ruokosirkkalintu,vassångare,Savi's Warbler,,,species,0
+303,MX.33631,HELCER,Helopsaltes certhiola,sarasirkkalintu,starrsångare,Pallas's Grasshopper Warbler,LOCCER,Locustella certhiola,species,0
+304,MX.33666,ARUAED,Arundinax aedon,paksunokkakerttunen,tjocknäbbad sångare,Thick-billed Warbler,,Acrocephalus aedon; Iduna aedon,species,0
+305,MX.35207,,Junco hyemalis,tummajunkko,mörkögd junco,Dark-eyed Junco,,,species,0
+306,MX.32020,MELCAL,Melanocorypha calandra,arokiuru,kalanderlärka,Calandra Lark,,,species,0
+307,MX.32021,MELBIM,Melanocorypha bimaculata,ylänkökiuru,asiatisk kalanderlärka,Bimaculated Lark,,,species,0
+308,MX.32025,MELYEL,Melanocorypha yeltoniensis,mustakiuru,svartlärka,Black Lark,,,species,0
+309,MX.32033,CALBRA,Calandrella brachydactyla,lyhytvarvaskiuru,korttålärka,Greater Short-toed Lark,,,species,0
+310,MX.32056,GALCRI,Galerida cristata,töyhtökiuru,tofslärka,Crested Lark,,,species,0
+311,MX.32063,LULARB,Lullula arborea,kangaskiuru,trädlärka,Woodlark,,,species,0
+312,MX.5124939,,Alaudala rufescens,pikkukiuru,medelhavslärka,Mediterranean Short-toed Lark,,,species,0
+313,MX.5124941,,Alaudala heinei,kaspianpikkukiuru,turkestanlärka,Turkestan Short-toed Lark,,,species,0
+314,MX.32024,ALALEU,Alauda leucoptera,valkosiipikiuru,vitvingad lärka,White-winged Lark,MELLEU,Melanocorypha leucoptera,species,0
+315,MX.32065,ALAARV,Alauda arvensis,kiuru,sånglärka,Eurasian Skylark,,,species,0
+316,MX.32076,EREALP,Eremophila alpestris,tunturikiuru,berglärka,Horned Lark,,,species,0
+317,MX.32120,RIPRIP,Riparia riparia,törmäpääsky,backsvala,Sand Martin,,,species,0
+318,MX.32128,PTYRUP,Ptyonoprogne rupestris,kalliopääsky,klippsvala,Eurasian Crag Martin,,Hirundo rupestris,species,0
+319,MX.32132,HIRRUS,Hirundo rustica,haarapääsky,ladusvala,Barn Swallow,,,species,0
+320,MX.32163,DELURB,Delichon urbicum,räystäspääsky,hussvala,Common House Martin,,Delichon urbica,species,0
+321,MX.32149,CECDAU,Cecropis daurica,aasianruostepääsky,tempelsvala,Eastern Red-rumped Swallow,HIRDAU,Hirundo daurica,species,0
+322,MX.5084069,CECRUF,Cecropis rufula,ruostepääsky,rostgumpsvala,European Red-rumped Swallow,,Cecropis daurica; Hirundo rufula,species,0
+323,MX.32204,ANTRIC,Anthus richardi,isokirvinen,större piplärka,Richard's Pipit,,Anthus novaeseelandiae,species,0
+324,MX.32206,ANTGOD,Anthus godlewskii,mongoliankirvinen,mongolpiplärka,Blyth's Pipit,,,species,0
+325,MX.32207,ANTCAM,Anthus campestris,nummikirvinen,fältpiplärka,Tawny Pipit,,,species,0
+326,MX.32215,ANTHOD,Anthus hodgsoni,taigakirvinen,sibirisk piplärka,Olive-backed Pipit,,,species,0
+327,MX.32214,ANTTRI,Anthus trivialis,metsäkirvinen,trädpiplärka,Tree Pipit,,,species,0
+328,MX.32218,ANTGUS,Anthus gustavi,tundrakirvinen,tundrapiplärka,Pechora Pipit,,,species,0
+329,MX.32213,ANTPRA,Anthus pratensis,niittykirvinen,ängspiplärka,Meadow Pipit,,,species,0
+330,MX.32217,ANTCER,Anthus cervinus,lapinkirvinen,rödstrupig piplärka,Red-throated Pipit,,,species,0
+331,MX.32221,ANTPET,Anthus petrosus,luotokirvinen,skärpiplärka,Eurasian Rock Pipit,,,species,0
+332,MX.32180,MOTFLA,Motacilla flava,keltavästäräkki,gulärla,Western Yellow Wagtail,,,species,0
+333,MX.32181,MOTCIT,Motacilla citreola,sitruunavästäräkki,citronärla,Citrine Wagtail,,,species,0
+334,MX.5007358,MOTTSC,Motacilla tschutschensis,aasiankeltavästäräkki,beringärla,Eastern Yellow Wagtail,,Motacilla flava,species,0
+335,MX.32182,MOTCIN,Motacilla cinerea,virtavästäräkki,forsärla,Grey Wagtail,,,species,0
+336,MX.32183,MOTALB,Motacilla alba,västäräkki,sädesärla,White Wagtail,,,species,0
+337,MX.32608,BOMGAR,Bombycilla garrulus,tilhi,sidensvans,Bohemian Waxwing,,,species,0
+338,MX.32625,CINCIN,Cinclus cinclus,koskikara,strömstare,White-throated Dipper,,,species,0
+339,MX.32696,TROTRO,Troglodytes troglodytes,peukaloinen,gärdsmyg,Eurasian Wren,,Nannus troglodytes,species,0
+340,MX.32772,PRUMOD,Prunella modularis,rautiainen,järnsparv,Dunnock,,,species,0
+341,MX.32767,PRUMON,Prunella montanella,taigarautiainen,sibirisk järnsparv,Siberian Accentor,,,species,0
+342,MX.32770,PRUATR,Prunella atrogularis,mustakurkkurautiainen,svartstrupig järnsparv,Black-throated Accentor,,,species,0
+343,MX.32763,PRUCOL,Prunella collaris,alppirautiainen,alpjärnsparv,Alpine Accentor,,,species,0
+344,MX.32878,CERGAL,Cercotrichas galactotes,ruostepyrstö,trädnäktergal,Rufous-tailed Scrub Robin,,,species,0
+345,MX.32801,ERIRUB,Erithacus rubecula,punarinta,rödhake,European Robin,,,species,0
+346,MX.32819,LUSLUS,Luscinia luscinia,satakieli,näktergal,Thrush Nightingale,,,species,0
+347,MX.32820,LUSMEG,Luscinia megarhynchos,etelänsatakieli,sydnäktergal,Common Nightingale,,,species,0
+348,MX.32821,LUSSVE,Luscinia svecica,sinirinta,blåhake,Bluethroat,,Luscinia svecicus; Cyanecula svecica,species,0
+349,MX.32805,CALCAL,Calliope calliope,rubiinisatakieli,rubinnäktergal,Siberian Rubythroat,LUSCAL,Erithacus calliope; Luscinia calliope,species,0
+350,MX.32816,TARCYA,Tarsiger cyanurus,sinipyrstö,blåstjärt,Red-flanked Bluetail,,Erithacus cyanurus; Erithacus cyanurus,species,0
+351,MX.32832,IRAGUT,Irania gutturalis,kivikkosatakieli,vitstrupig näktergal,White-throated Irania,,,species,0
+352,MX.32894,PHOOCH,Phoenicurus ochruros,mustaleppälintu,svart rödstjärt,Black Redstart,,,species,0
+353,MX.32895,PHOPHO,Phoenicurus phoenicurus,leppälintu,rödstjärt,Common Redstart,,,species,0
+354,MX.32949,SAXRUB,Saxicola rubetra,pensastasku,buskskvätta,Whinchat,SAXTRA,,species,0
+355,MX.32956,SAXCAP,Saxicola caprata,nokitasku,svart buskskvätt,Pied Bush Chat,,,species,0
+356,MX.200001,SAXMAU,Saxicola maurus,sepeltasku,vitgumpad buskskvätta,Siberian Stonechat,SAXTOR,,species,0
+357,MX.32953,SAXOLA,Saxicola rubicola,mustapäätasku,svarthakad buskskvätta,European Stonechat,,,species,0
+358,MX.32979,OENISA,Oenanthe isabellina,arotasku,isabellastenskvätta,Isabelline Wheatear,,,species,0
+359,MX.32966,OENOEN,Oenanthe oenanthe,kivitasku,stenskvätta,Northern Wheatear,,,species,0
+360,MX.32971,OENPLE,Oenanthe pleschanka,nunnatasku,nunnestenskvätta,Pied Wheatear,,,species,0
+361,MX.5084144,OENMEL,Oenanthe melanoleuca,kirjotasku,östlig medelhavsstenskvätta,Eastern Black-eared Wheatear,,Oenanthe hispanica,species,0
+362,MX.32976,OENDES,Oenanthe deserti,aavikkotasku,ökenstenskvätta,Desert Wheatear,,,species,0
+363,MX.33010,MONSAX,Monticola saxatilis,kivikkorastas,stentrast,Common Rock Thrush,,,species,0
+364,MX.33015,MONSOL,Monticola solitarius,sinirastas,blåtrast,Blue Rock Thrush,,,species,0
+365,MX.33051,ZOOAUR,Zoothera aurea,kirjorastas,guldtrast,White's Thrush,ZOODAU,,species,0
+366,MX.33081,CATUST,Catharus ustulatus,korpirastas,beigekindad skogstrast,Swainson's Thrush,,,species,0
+367,MX.33104,TURTOR,Turdus torquatus,sepelrastas,ringtrast,Ring Ouzel,,,species,0
+368,MX.33106,TURMER,Turdus merula,mustarastas,koltrast,Common Blackbird,,,species,0
+369,MX.33114,TUROBS,Turdus obscurus,harmaakurkkurastas,gråhalsad trast,Eyebrowed Thrush,,,species,0
+370,MX.33116,TURNAU,Turdus naumanni,ruosterastas,rödtrast,Naumann's Thrush,,,species,0
+371,MX.200002,TUREUN,Turdus eunomus,ruostesiipirastas,bruntrast,Dusky Thrush,,,species,0
+372,MX.33115,TURATR,Turdus atrogularis,mustakaularastas,taigatrast,Black-throated Thrush,,,species,0
+373,MX.33117,TURPIL,Turdus pilaris,räkättirastas,björktrast,Fieldfare,,,species,0
+374,MX.33119,TURPHI,Turdus philomelos,laulurastas,taltrast,Song Thrush,,Turdus ericetorum,species,0
+375,MX.33118,TURILI,Turdus iliacus,punakylkirastas,rödvingetrast,Redwing,,Turdus musicus,species,0
+376,MX.33121,TURVIS,Turdus viscivorus,kulorastas,dubbeltrast,Mistle Thrush,,,species,0
+377,MX.33939,CURNIS,Curruca nisoria,kirjokerttu,höksångare,Barred Warbler,SYLNIS,Sylvia nisoria,species,0
+378,MX.33937,SYLCUR,Curruca curruca,hernekerttu,ärtsångare,Lesser Whitethroat,,Sylvia curruca,species,0
+379,MX.33938,CURNAN,Curruca nana,kääpiökerttu,ökensångare,Asian Desert Warbler,SYLNAN,Sylvia nana,species,0
+380,MX.33936,CURCOM,Curruca communis,pensaskerttu,törnsångare,Common Whitethroat,SYLCOM,Sylvia communis,species,0
+381,MX.33949,CURUND,Curruca undata,ruskokerttu,provencesångare,Dartford Warbler,SYLUND,Sylvia undata,species,0
+382,MX.33942,CURRUP,Curruca ruppeli,mustakurkkukerttu,svarthakad sångare,Rüppell's Warbler,SYLRUP,Sylvia ruppeli; Sylvia rueppelli,species,0
+383,MX.33943,CURMEL,Curruca melanocephala,samettipääkerttu,sammetshätta,Sardinian Warbler,SYLMEL,Sylvia melanocephala,species,0
+384,MX.5007634,,Curruca inornata,lännenrusokerttu,rostsångare,Western Subalpine Warbler,,,species,0
+385,MX.33946,CURCAN,Curruca cantillans,idänrusokerttu,rödstrupig sångare,Subalpine Warbler,SYLCAN,Sylvia cantillans; Sylvia cantillans,species,0
+386,MX.33671,IDUCAL,Iduna caligata,pikkukultarinta,stäppsångare,Booted Warbler,HIPCAL,Hippolais caligata,species,0
+387,MX.73578,IDURAM,Iduna rama,aavikkokultarinta,saxaulsångare,Sykes's Warbler,HIPRAM,,species,0
+388,MX.33672,IDUPAL,Iduna pallida,vaaleakultarinta,eksångare,Eastern Olivaceous Warbler,HIPPAL,Hippolais pallida,species,0
+389,MX.33676,HIPICT,Hippolais icterina,kultarinta,härmsångare,Icterine Warbler,,,species,0
+390,MX.33640,ACROLA,Acrocephalus paludicola,sarakerttunen,vattensångare,Aquatic Warbler,,,species,0
+391,MX.33641,ACRSCH,Acrocephalus schoenobaenus,ruokokerttunen,sävsångare,Sedge Warbler,,Acrocephalus scheonobaenus,species,0
+392,MX.33644,ACRAGR,Acrocephalus agricola,kenttäkerttunen,fältsångare,Paddyfield Warbler,,,species,0
+393,MX.33650,ACRDUM,Acrocephalus dumetorum,viitakerttunen,busksångare,Blyth's Reed Warbler,,,species,0
+394,MX.33649,ACRPAL,Acrocephalus palustris,luhtakerttunen,kärrsångare,Marsh Warbler,ACRRIS,,species,0
+395,MX.33646,ACRSCI,Acrocephalus scirpaceus,rytikerttunen,rörsångare,Common Reed Warbler,,,species,0
+396,MX.33651,ACRARU,Acrocephalus arundinaceus,rastaskerttunen,trastsångare,Great Reed Warbler,,,species,0
+397,MX.33935,SYLBOR,Sylvia borin,lehtokerttu,trädgårdssångare,Garden Warbler,,,species,0
+398,MX.33934,SYLATR,Sylvia atricapilla,mustapääkerttu,svarthätta,Eurasian Blackcap,,,species,0
+399,MX.33899,PHYCOR,Phylloscopus coronatus,amurinuunilintu,östlig kronsångare,Eastern Crowned Warbler,,Seicercus coronatus,species,0
+400,MX.33892,PHYNIT,Phylloscopus nitidus,kaukasianuunilintu,kaukasisk lundsångare,Green Warbler,,Seicercus nitidus,species,0
+401,MX.33893,PHYPLU,Phylloscopus plumbeitarsus,burjatianuunilintu,sibirisk lundsångare,Two-barred Warbler,,Seicercus plumbeitarsus,species,0
+402,MX.33891,PHYDES,Phylloscopus trochiloides,idänuunilintu,lundsångare,Greenish Warbler,,Seicercus trochiloides,species,0
+403,MX.33890,PHYBOR,Phylloscopus borealis,lapinuunilintu,nordsångare,Arctic Warbler,,Seicercus borealis,species,0
+404,MX.33887,PHYPRO,Phylloscopus proregulus,hippiäisuunilintu,kungsfågelsångare,Pallas's Leaf Warbler,,Abrornis proregulus,species,0
+405,MX.33889,PHYINO,Phylloscopus inornatus,taigauunilintu,taigasångare,Yellow-browed Warbler,,Abrornis inornatus,species,0
+406,MX.73589,PHYHUM,Phylloscopus humei,kashmirinuunilintu,bergstaigasångare,Hume's Leaf Warbler,,Abrornis humei,species,0
+407,MX.33884,PHYSCH,Phylloscopus schwarzi,siperianuunilintu,videsångare,Radde's Warbler,,,species,0
+408,MX.33879,PHYFUS,Phylloscopus fuscatus,ruskouunilintu,brunsångare,Dusky Warbler,,,species,0
+409,MX.33877,PHYBON,Phylloscopus bonelli,vuoriuunilintu,bergsångare,Western Bonelli's Warbler,,Rhadina bonelli,species,0
+410,MX.73591,PHYORI,Phylloscopus orientalis,balkaninuunilintu,balkansångare,Eastern Bonelli's Warbler,,Phylloscopus orientalis; Rhadina orientalis,species,0
+411,MX.33878,PHYSIB,Phylloscopus sibilatrix,sirittäjä,grönsångare,Wood Warbler,,Rhadina sibilatrix,species,0
+412,MX.33874,PHYCOL,Phylloscopus collybita,tiltaltti,gransångare,Common Chiffchaff,,Phylloscopus collybitus,species,0
+413,MX.73590,PHYIBE,Phylloscopus ibericus,iberiantiltaltti,iberisk gransångare,Iberian Chiffchaff,,,species,0
+414,MX.33873,PHYLUS,Phylloscopus trochilus,pajulintu,lövsångare,Willow Warbler,,,species,0
+415,MX.5007615,PHYEXA,Phylloscopus examinandus,kamtšatkanuunilintu,kamtjatkanordsångare,Kamchatka Leaf Warbler,,,species,0
+416,MX.33954,REGREG,Regulus regulus,hippiäinen,kungsfågel,Goldcrest,,,species,0
+417,MX.33952,REGIGN,Regulus ignicapilla,tulipäähippiäinen,brandkronad kungsfågel,Common Firecrest,,Regulus ignicapillus,species,0
+418,MX.33989,MUSSTR,Muscicapa striata,harmaasieppo,grå flugsnappare,Spotted Flycatcher,,,species,0
+419,MX.34029,FICPAR,Ficedula parva,pikkusieppo,mindre flugsnappare,Red-breasted Flycatcher,,,species,0
+420,MX.4887361,FICLLA,Ficedula albicilla,idänpikkusieppo,tajgaflugsnappare,Taiga Flycatcher,,,species,0
+421,MX.34022,FICALB,Ficedula albicollis,sepelsieppo,halsbandsflugsnappare,Collared Flycatcher,,,species,0
+422,MX.34021,FICHYP,Ficedula hypoleuca,kirjosieppo,svartvit flugsnappare,European Pied Flycatcher,,Muscicapa hypoleuca,species,0
+423,MX.33492,PANBIA,Panurus biarmicus,viiksitimali,skäggmes,Bearded Reedling,,,species,0
+424,MX.34505,AEGCAU,Aegithalos caudatus,pyrstötiainen,stjärtmes,Long-tailed Tit,,,species,0
+425,MX.34575,CYACYA,Cyanistes cyanus,valkopäätiainen,azurmes,Azure Tit,PARCYA,Parus cyanus,species,0
+426,MX.34574,CYACAE,Cyanistes caeruleus,sinitiainen,blåmes,Eurasian Blue Tit,PARCAE,Parus caeruleus,species,0
+427,MX.34567,PARMAJ,Parus major,talitiainen,talgoxe,Great Tit,,,species,0
+428,MX.34549,PERATE,Periparus ater,kuusitiainen,svartmes,Coal Tit,PARATE,Parus ater,species,0
+429,MX.34553,LOPCRI,Lophophanes cristatus,töyhtötiainen,tofsmes,European Crested Tit,PARCRI,Parus cristatus,species,0
+430,MX.34532,POEPAL,Poecile palustris,viitatiainen,entita,Marsh Tit,PARPAL,Parus palustris,species,0
+431,MX.34535,POEMON,Poecile montanus,hömötiainen,talltita,Willow Tit,PARMON,Parus montanus; Parus songarus,species,0
+432,MX.34542,POECIN,Poecile cinctus,lapintiainen,lappmes,Siberian Tit,PARCIN,Parus cinctus,species,0
+433,MX.34586,SITEUR,Sitta europaea,pähkinänakkeli,nötväcka,Eurasian Nuthatch,,,species,0
+434,MX.34616,CERFAM,Certhia familiaris,puukiipijä,trädkrypare,Eurasian Treecreeper,,,species,0
+435,MX.34517,REMPEN,Remiz pendulinus,pussitiainen,pungmes,Eurasian Penduline Tit,,,species,0
+436,MX.36871,ORIORI,Oriolus oriolus,kuhankeittäjä,sommargylling,Eurasian Golden Oriole,,,species,0
+437,MX.32560,LANCRI,Lanius cristatus,siperianlepinkäinen,brun törnskata,Brown Shrike,,,species,0
+438,MX.73581,LANISA,Lanius isabellinus,punapyrstölepinkäinen,isabellatörnskata,Isabelline Shrike,,,species,0
+439,MX.32561,LANCOL,Lanius collurio,pikkulepinkäinen,törnskata,Red-backed Shrike,,,species,0
+440,MX.32568,LANMIN,Lanius minor,mustaotsalepinkäinen,svartpannad törnskata,Lesser Grey Shrike,,,species,0
+441,MX.32570,LANEXC,Lanius excubitor,isolepinkäinen,varfågel,Great Grey Shrike,,,species,0
+442,MX.73582,LANMER,Lanius meridionalis,etelänisolepinkäinen,iberisk varfågel,Iberian Grey Shrike,LANEXCM,,species,0
+443,MX.32578,LANSEN,Lanius senator,punapäälepinkäinen,rödhuvad törnskata,Woodchat Shrike,,,species,0
+444,MX.32579,LANNUB,Lanius nubicus,valko-otsalepinkäinen,masktörnskata,Masked Shrike,,,species,0
+445,MX.5007237,LANPHO,Lanius phoenicuroides,ruostepäälepinkäinen,turkestantörnskata,Red-tailed Shrike,,,species,0
+446,MX.5007241,LANBOR,Lanius borealis,taigaisolepinkäinen,beringvarfågel,Northern Shrike,,,species,0
+447,MX.37090,GARGLA,Garrulus glandarius,närhi,nötskrika,Eurasian Jay,,,species,0
+448,MX.37095,PERINF,Perisoreus infaustus,kuukkeli,lavskrika,Siberian Jay,,,species,1
+449,MX.37122,PICPIC,Pica pica,harakka,skata,Eurasian Magpie,,,species,0
+450,MX.37135,NUCCAR,Nucifraga caryocatactes,pähkinähakki,nötkråka,Spotted Nutcracker,,,species,0
+451,MX.37156,CORFRU,Corvus frugilegus,mustavaris,råka,Rook,,,species,0
+452,MX.73566,CORONE,Corvus corone,varis,kråka,Carrion Crow,CORNIX,Corvus corone cornix,species,0
+453,MX.37178,CORRAX,Corvus corax,korppi,korp,Northern Raven,,,species,0
+454,MX.37143,COLDAU,Coloeus dauuricus,idännaakka,klippkaja,Daurian Jackdaw,CORDAU,Corvus dauuricus,species,0
+455,MX.37142,COLMON,Coloeus monedula,naakka,kaja,Western Jackdaw,CORMON,Corvus monedula,species,0
+456,MX.36817,STUVUL,Sturnus vulgaris,kottarainen,stare,Common Starling,,,species,0
+457,MX.36816,PASROS,Pastor roseus,punakottarainen,rosenstare,Rosy Starling,STUROS,Sturnus roseus,species,0
+458,MX.36573,PASDOM,Passer domesticus,varpunen,gråsparv,House Sparrow,,,species,0
+459,MX.36574,PASHIS,Passer hispaniolensis,pensasvarpunen,spansk sparv,Spanish Sparrow,,,species,0
+460,MX.36589,PASMON,Passer montanus,pikkuvarpunen,pilfink,Eurasian Tree Sparrow,,,species,0
+461,MX.36237,FRICOE,Fringilla coelebs,peippo,bofink,Common Chaffinch,,,species,0
+462,MX.36239,FRIMON,Fringilla montifringilla,järripeippo,bergfink,Brambling,,,species,0
+463,MX.36242,SERSER,Serinus serinus,keltahemppo,gulhämpling,European Serin,,,species,0
+464,MX.36245,CARCIT,Carduelis citrinella,sitruunahemppo,citronsiska,Citril Finch,SERCIT,Serinus citrinella,species,0
+465,MX.36306,CARCAR,Carduelis carduelis,tikli,steglits,European Goldfinch,,,species,0
+466,MX.36359,LOXLEU,Loxia leucoptera,kirjosiipikäpylintu,bändelkorsnäbb,Two-barred Crossbill,,,species,0
+467,MX.36358,LOXCUR,Loxia curvirostra,pikkukäpylintu,mindre korsnäbb,Red Crossbill,,,species,0
+468,MX.36356,LOXPYT,Loxia pytyopsittacus,isokäpylintu,större korsnäbb,Parrot Crossbill,,,species,0
+469,MX.36283,CHLCHL,Chloris chloris,viherpeippo,grönfink,European Greenfinch,CARCHL,Carduelis chloris,species,0
+470,MX.36309,LINFLA,Linaria flavirostris,vuorihemppo,vinterhämpling,Twite,CARRIS; LINRIS,Carduelis flavirostris,species,0
+471,MX.36310,LINCAN,Linaria cannabina,hemppo,hämpling,Common Linnet,CARCAN,Carduelis cannabina; Linaria vulgaris; Acanthis cannabina,species,0
+472,MX.36308,ACAFLA,Acanthis flammea,urpiainen,gråsiska,Common Redpoll,CARMEA,Carduelis flammea,species,0
+473,MX.73545,CARHOR,Acanthis hornemanni,tundraurpiainen,snösiska,Arctic Redpoll,,Carduelis hornemanni; Acanthis flammea hornemanni,species,0
+474,MX.36287,SPISPI,Spinus spinus,vihervarpunen,grönsiska,Eurasian Siskin,CARSPI,Carduelis spinus,species,0
+475,MX.36331,CARERY,Carpodacus erythrinus,punavarpunen,rosenfink,Common Rosefinch,,Erythrina erythrina,species,0
+476,MX.36321,BUCGIT,Bucanetes githagineus,aavikkotulkku,Ökentrumpetare,Trumpeter Finch,,Rhodopechys githaginea,species,0
+477,MX.36351,PINENU,Pinicola enucleator,taviokuurna,tallbit,Pine Grosbeak,,,species,0
+478,MX.36366,PYRPYR,Pyrrhula pyrrhula,punatulkku,domherre,Eurasian Bullfinch,,,species,0
+479,MX.36368,COCCOC,Coccothraustes coccothraustes,nokkavarpunen,stenknäck,Hawfinch,,,species,0
+480,MX.35921,SETSTR,Setophaga striata,viirukerttuli,vitkindad skogssångare,Blackpoll Warbler,DENSTR,Dendroica striata,species,0
+481,MX.35194,PASILI,Passerella iliaca,kettusirkku,Rävsparv,Fox Sparrow,,,species,0
+482,MX.35203,ZONALB,Zonotrichia albicollis,valkokurkkusirkku,vitstrupig sparv,White-throated Sparrow,,,species,0
+483,MX.35185,CALLAP,Calcarius lapponicus,lapinsirkku,lappsparv,Lapland Longspur,,,species,0
+484,MX.35189,PLENIV,Plectrophenax nivalis,pulmunen,snösparv,Snow Bunting,,,species,0
+485,MX.35179,EMBSPO,Emberiza spodocephala,harmaapääsirkku,gråhuvad sparv,Black-faced Bunting,,Schoeniclus spodocephala,species,0
+486,MX.35147,EMBLEU,Emberiza leucocephalos,mäntysirkku,tallsparv,Pine Bunting,,Emberiza leucocephala,species,0
+487,MX.35146,EMBCIT,Emberiza citrinella,keltasirkku,gulsparv,Yellowhammer,,,species,0
+488,MX.35154,EMBHOR,Emberiza hortulana,peltosirkku,ortolansparv,Ortolan Bunting,,,species,0
+489,MX.35151,EMBBUC,Emberiza buchanani,kivikkosirkku,bergortolan,Grey-necked Bunting,,,species,0
+490,MX.35155,EMBCAE,Emberiza caesia,ruostekurkkusirkku,rostsparv,Cretzschmar's Bunting,,,species,0
+491,MX.35167,EMBRUS,Emberiza rustica,pohjansirkku,videsparv,Rustic Bunting,,Schoeniclus rusticus; Schoeniclus rusticus,species,0
+492,MX.35165,EMBPUS,Emberiza pusilla,pikkusirkku,dvärgsparv,Little Bunting,,Schoeniclus pusillus,species,0
+493,MX.35174,EMBRUT,Emberiza rutila,kastanjasirkku,rödbrun sparv,Chestnut Bunting,,Schoeniclus rutilus,species,0
+494,MX.35169,EMBAUR,Emberiza aureola,kultasirkku,gyllensparv,Yellow-breasted Bunting,,Schoeniclus aureolus,species,0
+495,MX.35182,EMBSCH,Emberiza schoeniclus,pajusirkku,sävsparv,Common Reed Bunting,,Schoeniclus schoeniclus,species,0
+496,MX.35181,EMBPAL,Emberiza pallasi,pikkupajusirkku,dvärgsävsparv,Pallas's Reed Bunting,,Schoeniclus pallasi,species,0
+497,MX.35177,EMBBRU,Emberiza bruniceps,ruskopääsirkku,stäppsparv,Red-headed Bunting,,Granativora bruniceps,species,0
+498,MX.35176,EMBMEL,Emberiza melanocephala,mustapääsirkku,svarthuvad sparv,Black-headed Bunting,,Granativora melanocephala; Melophus melanocephalus,species,0
+499,MX.35145,EMBCAL,Emberiza calandra,harmaasirkku,kornsparv,Corn Bunting,MILCAL,Miliaria calandra,species,0
+500,MX.35166,EMBCHR,Emberiza chrysophrys,kultakulmasirkku,gulbrynad sparv,Yellow-browed Bunting,,Schoeniclus chrysophrys,species,0

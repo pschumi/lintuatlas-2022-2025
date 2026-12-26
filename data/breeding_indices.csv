@@ -1,0 +1,22 @@
+breeding_index,breeding_evidence_category,description
+10,A,"Observed an individual of the species during the breeding season, but the observation does not suggest breeding in the respective atlas square. Index 10 includes birds that are presumably on migration (birds in overflight or on stopover sites), birds interpreted as heading to neighbouring atlas squares (e.g. foraging trips), clearly non-breeding vagrants, young birds, and rarities for which the atlas square is not in their range. Index 10 is also given to observations of species whose breeding season has not yet started or is already over (especially when making species lists)."
+20,B,"Observed a single bird in one day (e.g. singing or displaying male, observed female) in the breeding season in a possible nesting habitat of the species, and breeding of the species in the atlas square is possible. Either the place was visited only once, or the bird was observed only once despite several visits."
+30,B,"Observed a pair in one day in the breeding season in a possible nesting habitat, and breeding of the species in the atlas square is possible."
+40,C,"Observed a singing, displaying, or otherwise persistently staying male in the same place (i.e. on a permanent territory) on at least two days in the same breeding season."
+50,C,Observed a female or a pair staying in the same place on at least two days in the same breeding season.
+60,C,Observed a bird or pair in the breeding season in a manner strongly suggesting breeding.
+61,C,The bird/pair frequently visits a probable nesting site (e.g. regularly lands in the same reed bed or island).
+62,C,"The bird/pair builds a nest (digs or excavates a nest hole, carries nesting material, etc.)."
+63,C,The bird/pair gives warning calls because the nest or brood is apparently nearby.
+64,C,The bird/pair performs injury feigning such as broken-wing display or otherwise attempts to distract the observer away apparently from the nest or brood.
+65,C,The bird/pair dive-bombs or behaves otherwise threateningly toward the observer (e.g. owls and terns) because the nest or brood is apparently nearby.
+66,C,"Seen a nest with fresh nesting material (e.g. decorated nests of raptors) or food remains; however, no definite proof of eggs or chicks."
+70,D,Observed indirect evidence of confirmed breeding.
+71,D,"Seen used nest with eggs or eggshells, dead brood or remains of chicks, “dandruff” from feather sheaths etc., indicating that breeding occurred in the same year."
+72,D,"Observed a bird entering or leaving a nest in a way that clearly indicates breeding (although eggs or chicks have not been seen or chicks not heard, e.g. high nests or nest holes)."
+73,D,Observed recently fledged young (nidicolous species) or downy young (nidifugous species) that can be considered born within the atlas square.
+74,D,"Observed an adult carrying or transporting food for young or a faecal sac, and the nest can be considered situating within the atlas square."
+75,D,Adult seen incubating in the nest.
+80,D,Observed direct evidence of confirmed breeding.
+81,D,Nest with young heard (e.g. high nests or nest holes).
+82,D,Seen eggs or living young in the nest.

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suomen 4. lintuatlas – ruutukartta</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Suomen 4. lintuatlas <span>2022–2025</span></h1>
+  <label class="switch"><input type="checkbox" id="hakki"> Korosta Hakin ruudut</label>
+</header>
+<main>
+  <section id="species" aria-label="Lajit">
+    <input type="search" id="search" placeholder="Hae lajia: suomi, tieteellinen, ruotsi, englanti" aria-label="Hae lajia">
+    <div class="row">
+      <select id="sort" aria-label="Lajien järjestys">
+        <option value="sys">Systemaattinen järjestys</option>
+        <option value="abc">Aakkosjärjestys</option>
+        <option value="many">Yleisin ensin</option>
+        <option value="hakki">Hakin yleisin ensin</option>
+      </select>
+    </div>
+    <label class="check"><input type="checkbox" id="onlyHakki"> Vain Hakin alueella pesivät</label>
+    <div class="listhead"><span>Laji</span><span id="listunit"></span></div>
+    <div id="list"></div>
+  </section>
+  <section id="mapwrap" aria-label="Kartta">
+    <svg id="map" role="img" aria-label="Suomen kartta atlasruutuina">
+      <path id="land"/><g id="cells"></g><path id="border"/><path id="hakkihalo"/><path id="hakkiline"/><rect id="selected" width="10" height="10"/>
+    </svg>
+    <div id="zoom">
+      <button id="in" aria-label="Lähennä">+</button><button id="out" aria-label="Loitonna">−</button>
+      <button id="full">Koko Suomi</button><button id="toHakki">Hakin alue</button>
+    </div>
+    <div id="legend"></div>
+    <div id="tip" hidden></div>
+  </section>
+  <section id="details" aria-label="Tulokset" aria-live="polite"></section>
+</main>
+<footer>
+  Aineisto: Björklund H. ym. (2026), <a href="https://doi.org/10.5281/zenodo.25097067">Finnish breeding bird atlases 1974–2025</a>, v1.1.0, Luomus,
+  <a href="https://creativecommons.org/licenses/by/4.0/deed.fi">CC BY 4.0</a>; koostettu tätä karttaa varten.
+  Rajat: <a href="https://gist.github.com/mikkohei13/0acf09633a1635b5363d47c5603fd789">mikkohei13</a>.
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #fff; --ink: #191919; --ink2: #666; --line: #e7e7e7; --axis: #8a8a8a;
+  --empty: #ececec; --hakki: #d9540f; --focus: #2370cd; --wash: #eaf3fe;
+  --catA: #b5b5b5; --catB: #84b9f3; --catC: #338ced; --catD: #0f4a96;
+  --n1: #cce3fd; --n2: #9dc8f7; --n3: #6aabf1; --n4: #257de0; --n5: #0f4a96;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c; --line: #303030; --axis: #777;
+    --empty: #292929; --hakki: #f47230; --focus: #6aabf1; --wash: #1c2c40;
+    --catA: #5c5c5c; --catB: #1757ac; --catC: #519ced; --catD: #cce3fd;
+    --n1: #0e3d7e; --n2: #1b64be; --n3: #338ced; --n4: #84b9f3; --n5: #cce3fd;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; height: 100vh; display: flex; flex-direction: column; background: var(--page); color: var(--ink);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding: 10px 16px; }
+h1 { font-size: 20px; margin: 0; } h1 span { color: var(--ink2); font-weight: 400; }
+h2 { font-size: 18px; margin: 0; } h2::first-letter, #list b::first-letter { text-transform: uppercase; }
+h3 { font-size: 14px; margin: 18px 0 4px; }
+.switch { font-weight: 600; border: 2px solid var(--hakki); border-radius: 6px; padding: 6px 12px; cursor: pointer; background: var(--surface); }
+.switch input { accent-color: var(--hakki); }
+main { flex: 1; min-height: 0; display: grid; grid-template-columns: 290px minmax(0, 1fr) 360px; gap: 1px; background: var(--line); border-block: 1px solid var(--line); }
+main > section { background: var(--surface); min-height: 0; }
+#species { display: flex; flex-direction: column; gap: 8px; padding: 12px 0 0; }
+#species > :not(#list) { margin-inline: 12px; }
+#species > #search { width: calc(100% - 24px); }
+input[type=search], select { width: 100%; padding: 8px; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; }
+.check { cursor: pointer; }
+.listhead { display: flex; justify-content: space-between; color: var(--ink2); font-size: 12px; }
+#list { overflow-y: auto; flex: 1; border-top: 1px solid var(--line); }
+#list button { display: flex; width: 100%; gap: 8px; justify-content: space-between; align-items: baseline; text-align: left; padding: 6px 12px; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+#list button:hover { background: var(--page); }
+#list button[aria-pressed=true] { background: var(--wash); box-shadow: inset 3px 0 var(--focus); }
+#list b { font-weight: 500; display: block; } #list i, .muted { color: var(--ink2); font-size: 12px; }
+#list p { margin: 12px; }
+.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+
+#mapwrap { position: relative; overflow: hidden; }
+#map { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#map.drag { cursor: grabbing; }
+#land { fill: var(--empty); }
+#border { fill: none; stroke: var(--axis); stroke-width: 1; vector-effect: non-scaling-stroke; pointer-events: none; }
+#cells rect { fill: transparent; stroke: var(--surface); stroke-width: .4; }
+#cells .A { fill: var(--catA); } #cells .B { fill: var(--catB); } #cells .C { fill: var(--catC); } #cells .D { fill: var(--catD); }
+#cells .n1 { fill: var(--n1); } #cells .n2 { fill: var(--n2); } #cells .n3 { fill: var(--n3); } #cells .n4 { fill: var(--n4); } #cells .n5 { fill: var(--n5); }
+#hakkihalo { fill: none; stroke: var(--surface); stroke-width: 4; stroke-linecap: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+#hakkiline { fill: none; stroke: var(--hakki); stroke-width: 2; stroke-linecap: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+#selected { fill: none; stroke: var(--ink); stroke-width: 2.5; vector-effect: non-scaling-stroke; pointer-events: none; }
+#zoom { position: absolute; right: 10px; bottom: 10px; display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+#zoom button, .link { font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+#legend { position: absolute; left: 10px; top: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12px; max-width: 150px; pointer-events: none; }
+#legend div { display: flex; gap: 6px; align-items: center; }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 2px; flex: none; }
+.sw.A { background: var(--catA); } .sw.B { background: var(--catB); } .sw.C { background: var(--catC); } .sw.D { background: var(--catD); }
+.sw.n1 { background: var(--n1); } .sw.n2 { background: var(--n2); } .sw.n3 { background: var(--n3); } .sw.n4 { background: var(--n4); } .sw.n5 { background: var(--n5); }
+.sw.none { background: var(--empty); } .sw.hk { border: 2.5px solid var(--hakki); }
+#tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 6px 9px; font-size: 12px; max-width: 240px; box-shadow: 0 2px 8px #0003; }
+
+#details { overflow-y: auto; padding: 14px 16px; }
+#details p { margin: 6px 0; }
+.top { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+table { border-collapse: collapse; width: 100%; margin-top: 6px; }
+th { text-align: left; font-weight: 500; font-size: 12px; color: var(--ink2); } th.num { text-align: right; }
+td, th { padding: 4px 6px 4px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td .sw { margin-right: 6px; vertical-align: -1px; }
+td button { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; text-decoration: underline; text-decoration-color: var(--axis); text-underline-offset: 3px; }
+footer { padding: 6px 16px; font-size: 12px; color: var(--ink2); } a { color: inherit; }
+
+@media (max-width: 1000px) {
+  body { height: auto; }
+  main { grid-template-columns: minmax(0, 1fr); }
+  #mapwrap { height: 75vh; order: 1; } #map { height: calc(100% - 50px); } #details { order: 2; } #list { max-height: 260px; }
+}
